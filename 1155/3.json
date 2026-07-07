@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test Multi — Gold Badge",
+  "description": "Recognition for sustained governance participation.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/1155-3.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-1155"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Badges"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Rare"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3
+    }
+  ]
+}

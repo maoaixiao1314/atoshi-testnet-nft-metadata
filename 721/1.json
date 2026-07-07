@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test NFT — Solar Emblem #1",
+  "description": "A relic imbued with the power of a thousand suns.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/721-1.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Genesis"
+    },
+    {
+      "trait_type": "Series",
+      "value": "Solar Emblem"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 1
+    }
+  ]
+}

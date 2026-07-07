@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test NFT — Genesis Stone #0",
+  "description": "The primordial artifact of the Atoshi chain.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/721-0.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Genesis"
+    },
+    {
+      "trait_type": "Series",
+      "value": "Genesis Stone"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 0
+    }
+  ]
+}

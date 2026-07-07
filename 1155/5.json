@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test Multi — Ruby Badge",
+  "description": "Mythic tier — reserved for genesis validators.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/1155-5.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-1155"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Badges"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Legendary"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 5
+    }
+  ]
+}

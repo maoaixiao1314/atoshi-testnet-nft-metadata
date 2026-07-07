@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test NFT — Void Rune #4",
+  "description": "Ancient sigil said to seal misbehaving oracles.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/721-4.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Genesis"
+    },
+    {
+      "trait_type": "Series",
+      "value": "Void Rune"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 4
+    }
+  ]
+}

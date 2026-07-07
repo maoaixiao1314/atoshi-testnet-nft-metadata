@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test NFT — Sky Feather #3",
+  "description": "Plucked from a validator that could still fly.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/721-3.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Genesis"
+    },
+    {
+      "trait_type": "Series",
+      "value": "Sky Feather"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 3
+    }
+  ]
+}

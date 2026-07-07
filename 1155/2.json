@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test Multi — Silver Badge",
+  "description": "Awarded to active testnet contributors.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/1155-2.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-1155"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Badges"
+    },
+    {
+      "trait_type": "Tier",
+      "value": "Uncommon"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2
+    }
+  ]
+}

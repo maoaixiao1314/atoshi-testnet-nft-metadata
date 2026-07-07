@@ -1,0 +1,24 @@
+{
+  "name": "Atoshi Test NFT — Ocean Crystal #2",
+  "description": "A shard from the trench where old chains sleep.",
+  "image": "https://cdn.jsdelivr.net/gh/maoaixiao1314/atoshi-testnet-nft-metadata@main/images/721-2.svg",
+  "external_url": "https://atoshi.org",
+  "attributes": [
+    {
+      "trait_type": "Standard",
+      "value": "ERC-721"
+    },
+    {
+      "trait_type": "Collection",
+      "value": "Atoshi Genesis"
+    },
+    {
+      "trait_type": "Series",
+      "value": "Ocean Crystal"
+    },
+    {
+      "trait_type": "Token ID",
+      "value": 2
+    }
+  ]
+}
